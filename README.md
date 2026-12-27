@@ -6,4 +6,4 @@ Demo navegable de HARI – Homenaje Activo, con datos ficticios y pagos simulado
 - **Prototipo** adelanta los días o empieza de cero.
 - Si ya habías usado la versión anterior en este navegador, tus datos se conservan.
 
-Protectoras, necesidades, precios y personas son inventados. Versión: 27-12-2026 · entrega 1.
+Protectoras, necesidades, precios y personas son inventados. Versión: 27-12-2026 · entrega 2 con la corrección de las auditorías.
